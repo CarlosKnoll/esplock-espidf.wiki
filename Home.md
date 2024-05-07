@@ -25,10 +25,10 @@ Este projeto conta com alguns componentes principais para seu funcionamento. Aba
 | Componente  | Referência na wiki |
 | ------------- | ------------- |
 | Operação como Access Point  | [ESP como Access Point](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP-como-Access-Point)  |
-| Webserver embarcado  | [Webserver](https://github.com/CarlosKnoll/esplock-espidf/wiki)  |
-| Comunicação por protocolo websockets | [Websockets](https://github.com/CarlosKnoll/esplock-espidf/wiki) |
-| Módulo RFID | [Interface com RC522a](https://github.com/CarlosKnoll/esplock-espidf/wiki) |
-| Banco de dados interno | [SQlite3](https://github.com/CarlosKnoll/esplock-espidf/wiki) |
+| Webserver embarcado  | [Webserver](https://github.com/CarlosKnoll/esplock-espidf/wiki/Webserver)  |
+| Comunicação por protocolo websockets | [Websockets](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets) |
+| Módulo RFID | [Interface com RC522a](https://github.com/CarlosKnoll/esplock-espidf/wiki/Interface-com-Módulo-RFID) |
+| Banco de dados interno | [SQlite3](https://github.com/CarlosKnoll/esplock-espidf/wiki/Componente-SQLite3) |
 
 </div>
 
