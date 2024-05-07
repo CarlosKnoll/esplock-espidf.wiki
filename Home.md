@@ -14,15 +14,16 @@ Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do soft
   * [Instalação](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#instalação)
   * [SDK Configuration Editor (menuconfig)](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#sdk-configuration-editor)
   * [Monitoramento](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#monitoramento)
+  * [Instalação de componentes adicionais](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#componentes)
 
 ***
 
 # Principais componentes do projeto
-Este projeto conta com alguns componentes principais para seu funcionamento. Abaixo se encontra as páginas que detalham a construção destes componentes.
+Este projeto conta com algumas funcionalidades essenciais para seu funcionamento. Abaixo se encontra as páginas que detalham a implementação destas funcionalidades.
 
 <div align="center">
 
-| Componente  | Referência na wiki |
+| Funcionalidade  | Referência na wiki |
 | ------------- | ------------- |
 | Operação como Access Point  | [ESP como Access Point](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP-como-Access-Point)  |
 | Webserver embarcado  | [Webserver](https://github.com/CarlosKnoll/esplock-espidf/wiki/Webserver)  |
@@ -31,6 +32,12 @@ Este projeto conta com alguns componentes principais para seu funcionamento. Aba
 | Banco de dados interno | [SQlite3](https://github.com/CarlosKnoll/esplock-espidf/wiki/Componente-SQLite3) |
 
 </div>
+
+# Componentes do projeto
+Além de alguns componentes já instalados nativamente com a extensão ESP-IDF, também foi necessário utilizar algumas componentes externas:
+* [esp-idf-rc522](https://github.com/abobija/esp-idf-rc522)
+* [esp32-idf-sqlite3](https://github.com/siara-cc/esp32-idf-sqlite3)
+
 
 ***
 
