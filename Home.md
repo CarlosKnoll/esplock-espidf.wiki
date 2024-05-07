@@ -6,9 +6,8 @@ Na página abaixo se encontram detalhes sobre o kit utilizado durante o desenvol
 
 # Sobre a plataforma de desenvolvimento
 Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do software Visual Studio Code.
-* ESP-IDF
-  * INSTALAÇÃO
-  * PROJETO EXEMPLO: SOFTAP:
-  * SDK CONFIGURATION EDITOR
+* [ESP-IDF](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF)
+  * [Instalação](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#instalação)
+  * [SDK Configuration Editor (menuconfig)](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#sdk-configuration-editor)
 
 # Referências
