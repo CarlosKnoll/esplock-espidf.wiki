@@ -43,6 +43,15 @@ Para criar um novo projeto, o procedimento é:
   <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/1ffd2d25-32c1-4f26-8ab6-829b1a26d05f" />
 </p>
 
+6. Construa o projeto.
+7. Flash.
+8. Monitore.
+
+<p align="center">
+  <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/c262068d-db64-420c-8f5b-39b02bd631c8" />
+</p>
+
+
 ## SDK Configuration Editor
 Caso seja necessário alterar configurações do projeto após sua criação, é muito provável que essa alteração possa ser feita através do SDK Configuration Editor.
 O SDK Configuration Editor, ou MenuConfig, é a ferramenta dentro da extensão ESP-IDF que permite a configuração de diversos parâmetros do ESP. Existe duas maneiras de utilizar o MenuConfig:
@@ -65,6 +74,17 @@ Além das teclas de navegação mostradas pelo menu, caso não seja possível na
 <p align="center">
   <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/fc2e62ed-7515-4dda-a0cd-8aa8882ab145" />
 </p>
+
+## Monitoramento
+Para poder monitorar o ESP durante a execução do programa, deve-se configurar corretamente a frequência do cristal de oscilação, caso contrário, pode acontecer de o monitoramento ser inelegível.
+
+<p align="center">
+  <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/7b6bc4f1-803b-4757-9cbf-d1c696129a28" />
+</p>
+
+Esta configuração pode ser encontrada no menuconfig em: `Component config → Hardware Settings → Main XTAL Config → Main XTAL frequency`. O kit utilizado durante o desenvolvimento tem um cristal de frequência 26MHz.
+
+![image](https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/6eb4a3bf-c9d8-4c18-b4c0-7cf2c5bce5fa)
 
 
 
