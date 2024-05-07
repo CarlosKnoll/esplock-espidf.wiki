@@ -13,6 +13,7 @@ Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do soft
 * [ESP-IDF](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF)
   * [Instalação](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#instalação)
   * [SDK Configuration Editor (menuconfig)](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#sdk-configuration-editor)
+  * [Monitoramento](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#monitoramento)
 
 ***
 
