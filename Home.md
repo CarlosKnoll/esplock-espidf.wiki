@@ -1,14 +1,14 @@
-Características - Kit Heltec WiFi LoRa 32 (V2)
+Esta wiki tem como propósito a documentação do projeto e a experiência com o framework da espressif, relatando problemas e soluções encontradas durante o desenvolvimento, bem como detalhes relevantes.
 
-EXTENSÃO VSCODE: ESP-IDF
+# Sobre o kit de desenvolvimento
+Na página abaixo se encontram detalhes sobre o kit utilizado durante o desenvolvimento do projeto.
+* [Heltec WiFi LoRa 32 (V2)](https://github.com/CarlosKnoll/esplock-espidf/wiki/Características-‐-Kit-Heltec-WiFi-LoRa-32-(V2))
 
-• INSTALAÇÃO
-• PROJETO EXEMPLO: SOFTAP:
-• SDK CONFIGURATION EDITOR
+# Sobre a plataforma de desenvolvimento
+Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do software Visual Studio Code.
+* ESP-IDF
+  * INSTALAÇÃO
+  * PROJETO EXEMPLO: SOFTAP:
+  * SDK CONFIGURATION EDITOR
 
-PROBLEMAS
-• INSTALAÇÃO DA EXTENSÃO:
-• MONITORAMENTO:
-• CONFIGURAÇÃO EM SOFTAP:
-
-REFERÊNCIAS
+# Referências
