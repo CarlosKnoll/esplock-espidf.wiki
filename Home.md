@@ -20,11 +20,17 @@ Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do soft
 # Principais componentes do projeto
 Este projeto conta com alguns componentes principais para seu funcionamento. Abaixo se encontra as páginas que detalham a construção destes componentes.
 
-* Operação como Access Point - [ESP como Access Point](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP-como-Access-Point)
-* Webserver embarcado - [Webserver](https://github.com/CarlosKnoll/esplock-espidf/wiki)
-* Comunicação com protocolo websockets - [Websockets](https://github.com/CarlosKnoll/esplock-espidf/wiki)
-* Módulo RFID para leitura de cartões e tags - [Interface com RC522a](https://github.com/CarlosKnoll/esplock-espidf/wiki)
-* Banco de dados interno - [SQlite3](https://github.com/CarlosKnoll/esplock-espidf/wiki)
+<div align="center">
+
+| Componente  | Referência na wiki |
+| ------------- | ------------- |
+| Operação como Access Point  | [ESP como Access Point](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP-como-Access-Point)  |
+| Webserver embarcado  | [Webserver](https://github.com/CarlosKnoll/esplock-espidf/wiki)  |
+| Comunicação por protocolo websockets | [Websockets](https://github.com/CarlosKnoll/esplock-espidf/wiki) |
+| Módulo RFID | [Interface com RC522a](https://github.com/CarlosKnoll/esplock-espidf/wiki) |
+| Banco de dados interno | [SQlite3](https://github.com/CarlosKnoll/esplock-espidf/wiki) |
+
+</div>
 
 ***
 
