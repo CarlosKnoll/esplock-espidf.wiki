@@ -84,7 +84,9 @@ Para poder monitorar o ESP durante a execução do programa, deve-se configurar 
 
 Esta configuração pode ser encontrada no menuconfig em: `Component config → Hardware Settings → Main XTAL Config → Main XTAL frequency`. O kit utilizado durante o desenvolvimento tem um cristal de frequência 26MHz.
 
-![image](https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/6eb4a3bf-c9d8-4c18-b4c0-7cf2c5bce5fa)
+<p align="center">
+  <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/6eb4a3bf-c9d8-4c18-b4c0-7cf2c5bce5fa" />
+</p>
 
 
 
