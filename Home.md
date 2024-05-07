@@ -20,7 +20,7 @@ Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do soft
 # Principais componentes do projeto
 Este projeto conta com alguns componentes principais para seu funcionamento. Abaixo se encontra as páginas que detalham a construção destes componentes.
 
-* Módulo operando como Access Point - [SoftAP](https://github.com/CarlosKnoll/esplock-espidf/wiki)
+* Operação como Access Point - [ESP como Access Point](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP-como-Access-Point)
 * Webserver embarcado - [Webserver](https://github.com/CarlosKnoll/esplock-espidf/wiki)
 * Comunicação com protocolo websockets - [Websockets](https://github.com/CarlosKnoll/esplock-espidf/wiki)
 * Módulo RFID para leitura de cartões e tags - [Interface com RC522a](https://github.com/CarlosKnoll/esplock-espidf/wiki)
