@@ -18,7 +18,7 @@ Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do soft
 
 ***
 
-# Principais componentes do projeto
+# Principais Funcionalidades do projeto
 Este projeto conta com algumas funcionalidades essenciais para seu funcionamento. Abaixo se encontra as páginas que detalham a implementação destas funcionalidades.
 
 <div align="center">
