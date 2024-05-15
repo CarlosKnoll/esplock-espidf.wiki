@@ -4,6 +4,32 @@
 
 # Mensagens
 
+<div align="center">
+
+| Página | Direção | Referência na wiki |
+| -------| ------- | ------------------ |
+| Página inicial  | CLI → SVR | [Atualização de data](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#atualização-de-data-clisvr) |
+| | |
+| Página de acessos  | CLI → SVR | [População da tabela de histórico de acessos](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#população-da-tabela-de-histórico-de-acessos-clisvr) |
+| Página de acessos  | CLI → SVR | [Download do histórico de acessos](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#download-do-histórico-de-acessos-clisvr) |
+| Página de acessos  | CLI → SVR | [Limpar o histórico de acessos](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#limpar-o-histórico-de-acessos-clisvr) |
+| Página de acessos  | CLI ← SVR | [População da tabela de histórico de acessos](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#população-da-tabela-de-histórico-de-acessos-clisvr-1) |
+| | |
+| Página de usuários | CLI → SVR | [População da tabela de usuários](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#população-da-tabela-de-usuários-clisvr) |
+| Página de usuários | CLI → SVR | [Remoção de usuários](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#remoção-de-usuários-clisvr) |
+| Página de usuários | CLI ← SVR | [População da tabela de usuários](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#população-da-tabela-de-usuários-clisvr-1) |
+| Página de usuários | CLI ← SVR | [Remoção de usuários](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#remoção-de-usuários-clisvr-1) |
+| | |
+| Página de novo usuário | CLI → SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr) |
+| Página de novo usuário | CLI → SVR | [Cancelamento Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#cancelamento-leitura-da-tag-rfid-clisvr) |
+| Página de novo usuário | CLI ← SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-1) |
+| | |
+| Página de novo acesso | CLI → SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-2) |
+| Página de novo acesso | CLI → SVR | [Cancelamento Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#cancelamento-leitura-da-tag-rfid-clisvr-1) |
+| Página de novo acesso | CLI ← SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-3) |
+
+</div>
+
 ***
 
 ## Página Inicial
@@ -69,7 +95,7 @@ A mensagem temporária atual, portanto: `access#oldestID=1;data=11,Cartão,C4891
 Esta mensagem é interpretada pelo javascript `esplockAccess.js`, no cliente, que é encarregado de distinguir os dados e fazer a população da tabela de histórico de acessos.
 
 
-### Download do histórico de acessos
+### Download do histórico de acessos (CLI→SVR)
 
 Ao interagir com o botão de `Download`, o cliente envia uma mensagem para o servidor, buscando gerar um arquivo CSV com o histórico de acessos completo, presente no banco de dados. Esta é uma mensagem padronizada.
 
@@ -83,7 +109,7 @@ Esta mensagem tem o formato: `get`.
 
 Nota-se que a implementação atual não faz a limpeza dos arquivos, ou seja, o banco de dados continua com os dados do histórico, **e também permanece o arquivo CSV gerado no filesystem SPIFFS do ESP**, que tem um tamanho considerável e pode acarretar em problemas de armazenamento.
 
-### Limpar o histórico de acessos
+### Limpar o histórico de acessos (CLI→SVR)
 
 Ao interagir com o botão de `Limpar`, o cliente envia uma mensagem para o servidor, buscando limpar o histórico de acessos presente no banco de dados. Esta é uma mensagem padronizada.
 
