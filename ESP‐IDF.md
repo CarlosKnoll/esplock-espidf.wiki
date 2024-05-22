@@ -51,6 +51,7 @@ Para criar um novo projeto, o procedimento é:
   <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/c262068d-db64-420c-8f5b-39b02bd631c8" />
 </p>
 
+***
 
 ## SDK Configuration Editor
 Caso seja necessário alterar configurações do projeto após sua criação, é muito provável que essa alteração possa ser feita através do SDK Configuration Editor.
@@ -75,6 +76,8 @@ Além das teclas de navegação mostradas pelo menu, caso não seja possível na
   <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/fc2e62ed-7515-4dda-a0cd-8aa8882ab145" />
 </p>
 
+***
+
 ## Monitoramento
 Para poder monitorar o ESP durante a execução do programa, deve-se configurar corretamente a frequência do cristal de oscilação, caso contrário, pode acontecer de o monitoramento ser inelegível.
 
@@ -87,6 +90,8 @@ Esta configuração pode ser encontrada no menuconfig em: `Component config → 
 <p align="center">
   <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/6eb4a3bf-c9d8-4c18-b4c0-7cf2c5bce5fa" />
 </p>
+
+***
 
 ## Instalação de componentes adicionais
 O plug-in ESP-IDF para o VSCode contém diversas componentes por padrão. No entanto, existem também componentes legadas e/ou desenvolvidas pela comunidade. Para realizar a instalação destas componentes extras, basta:
