@@ -88,5 +88,16 @@ Esta configuração pode ser encontrada no menuconfig em: `Component config → 
   <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/6eb4a3bf-c9d8-4c18-b4c0-7cf2c5bce5fa" />
 </p>
 
+## Instalação de componentes adicionais
+O plug-in ESP-IDF para o VSCode contém diversas componentes por padrão. No entanto, existem também componentes legadas e/ou desenvolvidas pela comunidade. Para realizar a instalação destas componentes extras, basta:
+1. Fazer o download da componente desejada e extrair o conteúdo em um diretório próprio.
 
+<p align="center">
+  <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/0c3ffdd0-e2db-4814-a026-fa354ca62ee3" />
+</p>
 
+2. Recortar este diretório contendo os arquivos da componente e colar no diretório `components` da sua instalação do ESP-IDF: `IDF_PATH\components\`
+
+<p align="center">
+  <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/d9732f5d-57ec-4555-936d-41f66d7463f1" />
+</p>
