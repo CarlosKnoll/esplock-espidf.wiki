@@ -22,9 +22,9 @@
 | | |
 | Página de novo usuário | CLI → SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr) |
 | Página de novo usuário | CLI → SVR | [Cancelamento Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#cancelamento-leitura-da-tag-rfid-clisvr) |
-| Página de novo usuário | CLI → SVR | []() |
+| Página de novo usuário | CLI → SVR | [Adicionar novo usuário](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#adicionar-novo-usuário-clisvr) |
 | Página de novo usuário | CLI ← SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-1) |
-| Página de novo usuário | CLI ← SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-1) |
+| Página de novo usuário | CLI ← SVR | [Adicionar novo usuário](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#adicionar-novo-usuário-svrcli) |
 | | |
 | Página de novo acesso | CLI → SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-2) |
 | Página de novo acesso | CLI → SVR | [Cancelamento Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#cancelamento-leitura-da-tag-rfid-clisvr-1) |
