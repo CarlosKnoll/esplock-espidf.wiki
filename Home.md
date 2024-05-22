@@ -33,6 +33,8 @@ Este projeto conta com algumas funcionalidades essenciais para seu funcionamento
 
 </div>
 
+***
+
 # Componentes do projeto
 Além de alguns componentes já instalados nativamente com a extensão ESP-IDF, também foi necessário utilizar algumas componentes externas:
 * [esp-idf-rc522](https://github.com/abobija/esp-idf-rc522)
