@@ -22,6 +22,8 @@
 | | |
 | Página de novo usuário | CLI → SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr) |
 | Página de novo usuário | CLI → SVR | [Cancelamento Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#cancelamento-leitura-da-tag-rfid-clisvr) |
+| Página de novo usuário | CLI → SVR | []() |
+| Página de novo usuário | CLI ← SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-1) |
 | Página de novo usuário | CLI ← SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-1) |
 | | |
 | Página de novo acesso | CLI → SVR | [Leitura da TAG RFID](https://github.com/CarlosKnoll/esplock-espidf/wiki/Websockets#leitura-da-tag-rfid-clisvr-2) |
@@ -246,6 +248,35 @@ Esta mensagem tem o formato: `cancelRFID`.
 
 <p align="center">
   <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/8becfc22-70f8-4a94-889d-b6b1623a688a" />
+</p>
+
+### Adicionar novo usuário (CLI→SVR):
+
+Ao clicar no botão `Adicionar`, o cliente envia os dados do formulário para o servidor.
+
+A construção da mensagem e envio acontecem no arquivo `esplockAddUser.js`.
+
+Esta mensagem tem o formato: `addUser:User=[USUARIO];ID=[ID]`.
+
+<p align="center">
+  <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/21d63a2a-64f7-4bcc-915b-ff8411621855" />
+</p>
+
+### Adicionar novo usuário (SVR→CLI):
+
+Após identificar a mensagem requerendo uma adição de usuário, o servidor faz uma verificação para garantir que a TAG fornecida não se encontra cadastrada no sistema. Desta verificação, podemos ter dois resultados:
+1. O sistema identifica que a TAG já está presente no banco de dados.
+
+Neste caso, a mensagem retornada para o cliente tem o formato: `unavailable`. ~~(Atualmente não implementado).~~
+
+2. O sistema não identifica a TAG como já cadastrada.
+
+Logo após o cadastro do novo usuário, a mensagem retornada para o cliente tem o formato `success#add`.
+
+A construção da mensagem de resposta acontece no arquivo `Websockets.c`.
+
+<p align="center">
+  <img src="https://github.com/CarlosKnoll/esplock-espidf/assets/37182600/b7c47c6f-0804-46f4-bdb6-6bd7f8f664f5" />
 </p>
 
 ***
