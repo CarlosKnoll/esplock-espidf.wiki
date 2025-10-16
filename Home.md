@@ -9,7 +9,7 @@ Na página abaixo se encontram detalhes sobre o kit utilizado durante o desenvol
 ***
 
 # Sobre a plataforma de desenvolvimento
-Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do software Visual Studio Code.
+Para o desenvolvimento deste projeto, foi utilizado o framework ESP-IDF da Espressif, através da extensão ESP-IDF do software Visual Studio Code.
 * [ESP-IDF](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF)
   * [Instalação](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#instalação)
   * [SDK Configuration Editor (menuconfig)](https://github.com/CarlosKnoll/esplock-espidf/wiki/ESP‐IDF#sdk-configuration-editor)
@@ -19,7 +19,7 @@ Para o desenvolvimento deste projeto, foi utilizado a extensão ESP-IDF, do soft
 ***
 
 # Principais funcionalidades do projeto
-Este projeto conta com algumas funcionalidades essenciais para seu funcionamento. Abaixo se encontra as páginas que detalham a implementação destas funcionalidades.
+Este projeto conta com algumas funcionalidades essenciais para seu funcionamento. A seguir se encontram as páginas que detalham a implementação destas funcionalidades.
 
 <div align="center">
 
@@ -39,7 +39,6 @@ Este projeto conta com algumas funcionalidades essenciais para seu funcionamento
 Além de alguns componentes já instalados nativamente com a extensão ESP-IDF, também foi necessário utilizar algumas componentes externas:
 * [esp-idf-rc522](https://github.com/abobija/esp-idf-rc522)
 * [esp32-idf-sqlite3](https://github.com/siara-cc/esp32-idf-sqlite3)
-
 
 ***
 
